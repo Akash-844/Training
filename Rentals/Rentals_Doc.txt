@@ -1,0 +1,13 @@
+
+Create Application 
+yarn create next-app rentals
+
+configure:
+cd rentals
+yarn config set nodeLinker node-modules
+yarn install
+
+yarn install:
+yarn add lucide-react
+
+Global css can use the same utilities instead of hardcoding colors throughout the project.
