@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 90" fill="none">
+  <title>Rental logo</title>
+  <g stroke="#FACC15" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 72 V35 M15 49 Q24 29 39 36"/>
+    <path d="M51 54 H87 C87 25 50 28 50 53 C50 73 70 80 85 66"/>
+    <path d="M101 72 V35 M101 48 C111 25 136 30 136 51 V72"/>
+    <path d="M155 16 V58 Q155 78 175 69 M145 36 H175"/>
+    <ellipse cx="203" cy="54" rx="18" ry="19"/>
+    <path d="M221 35 V72 M246 13 V61 Q246 72 256 72"/>
+  </g>
+</svg>
