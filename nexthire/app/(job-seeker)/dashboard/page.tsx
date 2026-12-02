@@ -7,6 +7,12 @@ async function DashBoardContent() {
   await connection();
 
   const session = await auth();
+  console.log("REFRESH AUTH CHECK:", {
+    authenticated: Boolean(session?.user),
+    userId: session?.user?.id,
+    role: session?.user?.role,
+    expires: session?.expires
+  });
 
   if (!session?.user) {
     redirect("/login");
