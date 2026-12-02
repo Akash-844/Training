@@ -8,7 +8,6 @@ import {
   type ReactNode
 } from "react";
 
-// Define the available themes
 type Theme = "light" | "dark" | "system";
 
 // Define what the context provides
@@ -20,10 +19,8 @@ type ThemeContextType = {
 // Create a global theme context
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
-// Default theme when localStorage is unavailable
 let fallbackTheme: Theme = "light";
 
-// Get the saved theme from localStorage
 function getSnapshot(): Theme {
   try {
     const savedTheme = localStorage.getItem("theme");
@@ -37,7 +34,6 @@ function getSnapshot(): Theme {
       return savedTheme;
     }
   } catch {
-    // localStorage might be unavailable
     return fallbackTheme;
   }
 
@@ -49,9 +45,7 @@ function getServerSnapshot(): Theme {
   return "light";
 }
 
-// Listen for theme changes
 function subscribe(callback: () => void) {
-  // Listen for changes in the current browser tab
   window.addEventListener("theme-change", callback);
 
   // Listen for localStorage changes from other tabs
