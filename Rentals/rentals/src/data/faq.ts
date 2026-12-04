@@ -3,7 +3,7 @@ export const faqData = [
     id: 1,
     question: "What is rentals?",
     answer:
-      "Lumo is a rental marketplace where you can rent everyday items from people near you or earn money by renting out your own items."
+      "rental is a marketplace where you can rent everyday items from people near you or earn money by renting out your own items."
   },
   {
     id: 2,
@@ -43,7 +43,7 @@ export const faqData = [
   },
   {
     id: 8,
-    question: "Is Lumo available across India?",
+    question: "Is Rentals available across India?",
     answer:
       "You can browse and list rental items across India, depending on availability in your location."
   }
